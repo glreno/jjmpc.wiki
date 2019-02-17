@@ -45,7 +45,7 @@ This is the detailed version, including Pi setup. No installers used, manually p
 * `sudo chmod 777 /var/lib/mpd/music`
 * Use scp or rsync to copy files there, thus:
 * `/var/lib/mpd/music/Monty_Python/Holy_Grail/Track 01.mp3`
-* See [[jjmpc directory structure]]
+* See [[jjmpc directory structure|required directory structure]]
 ## Deploy jjmpc
 1. Make a dir on the pi
     * `mkdir ~/jjmpc`
@@ -62,6 +62,6 @@ This is the detailed version, including Pi setup. No installers used, manually p
     * `cd ~/jjmpc`
     * `sudo ./deploy.sh`
 2. When you hear the word "Greetings", everything is up and running.
-3. Press double-shift-start twice to shut down the pi.
+3. Press double-shift-start twice to shut down the pi. See [[controls overview|controls]]
 4. Wait for all the lights to stop flashing! When the pi is cleanly shut down it will have just a steady red power LED.
     
