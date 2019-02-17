@@ -3,9 +3,13 @@
 Software for a raspberry pi or similar tiny, low-power unix machine. With a suitable controller, you get a stereo that has no display, and real hardware buttons, so it can be used in the dark. Playlists are defined by the filenames of the mp3 files, and their directory structure. No need for an iTunes knockoff, just use simple Unix file manipulation.
 ## System Requirements
 * a low-power unix machine (this was designed for a Raspberry Pi)
+* A high-speed SD card for the Raspberry Pi (Pi internal sound is dependant on how hard the CPU has to work and how fast it can read from the card - so use Raspbian Lite and at least a class 6 card)
 * A standard 12-button USB joypad
 * [MPD server software](https://www.musicpd.org/) to do the actual playing of the mp3 files
-* (optional) external sound card, since the sound from a Raspberry Pi heaphone jack stinks
+* [Speech synthesizer software](http://http://espeak.sourceforge.net) to announce playlists
+* (optional) external sound card
+## Installation instructions
+* [[Manual setup, including Raspberry Pi setup|manual setup]]
 ## Why?
 Because I would rather spend a year writing software than buy a dozen mp3 players trying to find one I like. When I have insomnia, I like to listen to books on tape, or old comedy albums, etc. An mp3 player is great for that, but a smartphone or an iPod is **not**. You can't use a touchscreen without looking at it, which does not help me sleep. My old mp3 player (a Creative Zen Stone) has hardware buttons, and can be used by feel. Mostly. But it is getting old, and will not last forever.
 ## Main Features
