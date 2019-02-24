@@ -42,10 +42,13 @@ This is the detailed version, including Pi setup.
 1. `sudo apt-get update`
 2. `sudo apt-get install ./jjmpc_0.01~SNAPSHOT_all.deb`
 4. When you hear the word "Greetings", everything is up and running.
-5. Press double-shift-select-start twice to shut down the pi. See [[controls overview|controls]]
-6. Wait for all the lights to stop flashing! When the pi is cleanly shut down it will have just a steady red power LED.
 ## Deploy some mp3 files, in the correct directory structure
 * `sudo chmod 777 /var/lib/mpd/music`
 * Use scp or rsync to copy files there, thus:
 * `/var/lib/mpd/music/Monty_Python/Holy_Grail/Track 01.mp3`
 * See [[jjmpc directory structure|required directory structure]]
+* To force a reread of the music directory, restart jjmpc by pressing double-shift-start-select.
+## Shutting down
+* Press double-shift-select-start twice to shut down the pi. See [[controls overview|controls]]
+* Wait for all the lights to stop flashing! When the pi is cleanly shut down it will have just a steady red power LED.
+
