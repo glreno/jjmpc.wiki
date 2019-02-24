@@ -9,7 +9,8 @@ Software for a raspberry pi or similar tiny, low-power unix machine. With a suit
 * [Speech synthesizer software](http://http://espeak.sourceforge.net) to announce playlists
 * (optional) external sound card
 ## Installation instructions
-* [[Manual setup, including Raspberry Pi setup|manual setup]]
+* [[Setup|setup]] (includes Raspberry Pi setup)
+* [[Manual setup (the hard way)|manual setup]] (includes Raspberry Pi setup and installing dependencies by hand)
 ## Why?
 Because I would rather spend a year writing software than buy a dozen mp3 players trying to find one I like. When I have insomnia, I like to listen to books on tape, or old comedy albums, etc. An mp3 player is great for that, but a smartphone or an iPod is **not**. You can't use a touchscreen without looking at it, which does not help me sleep. My old mp3 player (a Creative Zen Stone) has hardware buttons, and can be used by feel. Mostly. But it is getting old, and will not last forever.
 ## Main Features
