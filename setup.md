@@ -40,7 +40,7 @@ This is the detailed version, including Pi setup.
     * `scp target/jjmpc_0.01~SNAPSHOT_all.deb pi@raspberrypi:jjmpc`
 ## Install jjmpc and required packages
 1. `sudo apt-get update`
-2. `sudo apt-get install ./jjmpc_0.01~SNAPSHOT_all.deb`
+2. `sudo apt install ./jjmpc_0.01~SNAPSHOT_all.deb`
 4. When you hear the word "Greetings", everything is up and running.
 ## Deploy some mp3 files, in the correct directory structure
 * `sudo chmod 777 /var/lib/mpd/music`
